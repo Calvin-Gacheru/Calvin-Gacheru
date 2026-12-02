@@ -13,7 +13,7 @@ Each featured repo opens with a short **model card**: task, method, result, and 
 |---|---|---|---|
 | A-01 | [**MyAnalyst**](https://github.com/Calvin-Gacheru/Automated-Junior-Analyst) | Autonomous analysis agent: EDA and forecasts on upload, self-correcting code in an isolated Docker sandbox, answers cited from your documents via RAG | LangGraph · FastAPI · pgvector · Docker |
 | A-02 | [**MySaidi**](https://github.com/Calvin-Gacheru/MySaidi) | AI productivity assistant that manages tasks, calendar and habits through conversation, shipped as a PWA | LangGraph · Groq · FastAPI · PostgreSQL |
-| B-01 | **MamaGuard** (code on request) | Maternal risk scoring with SHAP explanations and SMS follow-ups | XGBoost · SHAP · Africa's Talking |
+| B-01 | [**MamaGuard**](https://github.com/Calvin-Gacheru/Maternal-Risk-Detection-System) | Maternal risk scoring with SHAP explanations and SMS follow-ups | XGBoost · SHAP · Africa's Talking |
 | B-02 | [**Uber Price MLOps**](https://github.com/Calvin-Gacheru/Uber-Price-Prediction) | R² 0.985 (5-fold CV) on 93k rides, served via FastAPI + Streamlit with Docker and CI/CD | scikit-learn · Docker · GitHub Actions |
 
 #### Also worth a look
